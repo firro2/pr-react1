@@ -1,0 +1,9 @@
+.TitleLine{
+    width: 100%;
+    text-align: center;
+    margin-block: 50px;
+}
+
+.TitleLine__text{
+    font-size: CLAMP(35px,5vw,65px);
+}

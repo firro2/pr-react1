@@ -1,0 +1,21 @@
+.BoxImgText{
+    display: flex;
+    width: 100%;
+    justify-content: center;
+
+    font-size: clamp(4px,2vw,18px) ;
+}
+
+.BoxImgText__BoxImg{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.BoxImgText__img{
+    background-color: var(--main-color);
+    margin-inline: clamp(3px,2vw,20px);
+    width: clamp(40px,20vw,250px);
+    height: clamp(40px,20vw,250px);
+    border-radius: 25px;
+}

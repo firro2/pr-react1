@@ -1,0 +1,23 @@
+
+
+.Boximg3{
+    display: flex;
+    justify-content: center;
+
+    
+
+}
+
+.TopMod{
+    position: relative;
+    bottom: clamp(50px,10vw,150px);
+    margin-bottom: clamp(-50px,10vw,-250px) ;
+}
+
+.Boximg3__img{
+    background-color: var(--main-color);
+    margin-inline: clamp(3px,2vw,20px);
+    width: clamp(80px,20vw,330px);
+    height: clamp(80px,20vw,330px);
+    border-radius: 25px;
+}

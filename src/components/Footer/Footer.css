@@ -1,0 +1,20 @@
+footer{
+    background-color: var(--bg-color);
+    color: var(--main-color);
+    width: 100%;
+    padding-block: 100px ;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.butBox_but{
+    background-color: var(--main-color);
+    width: 39px;
+    height: 39px;
+    margin-inline: 4px;
+
+    border-radius: 5px;
+}
